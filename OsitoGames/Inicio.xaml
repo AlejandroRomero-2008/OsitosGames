@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="OsitoGames.Inicio"
+             Padding="0"
+             BackgroundColor="White"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+        <!-- Fondo 
+        <Image Source="fondo.jpg"
+               Aspect="AspectFill" /> -->
+
+        <!-- Contenido encima del fondo -->
+        <Grid Padding="12,12,12,20"
+              RowDefinitions="0.13*,0.24*,0.40*,0.23*">
+
+            <!-- Botón para pausar/reanudar música -->
+            <ImageButton Grid.Row="0"
+                         Source="musica.png"
+                         WidthRequest="54"
+                         HeightRequest="54"
+                         Aspect="AspectFit"
+                         BackgroundColor="Transparent"
+                         HorizontalOptions="End"
+                         VerticalOptions="Start"
+                         Clicked="OnMusicClicked" />
+
+            <!-- Título -->
+            <Label Grid.Row="1"
+                   Text="Osito Games"
+                   FontSize="40"
+                   FontAttributes="Bold"
+                   TextColor="#6B4226"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   FontFamily="Bubblegum Sans"/>
+
+            
+            <!-- Título -->
+            <Image Grid.Row="1"
+       Source="letrainicio.png"
+       Aspect="AspectFit"
+       HorizontalOptions="Center"
+       VerticalOptions="Center" />
+            
+            
+            <!-- oso -->
+            <Image Grid.Row="2"
+                   Source="oso.png"
+                   Aspect="AspectFit"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   Margin="0,0,0,-12" />
+
+            <!-- Botón Jugar -->
+            <ImageButton Grid.Row="3"
+                         Source="play.png"
+                         Aspect="AspectFit"
+                         BackgroundColor="Transparent"
+                         HorizontalOptions="Center"
+                         VerticalOptions="Center"
+                         HeightRequest="155"
+                         Clicked="OnPlayClicked" />
+        </Grid>
+    </Grid>
+</ContentPage>

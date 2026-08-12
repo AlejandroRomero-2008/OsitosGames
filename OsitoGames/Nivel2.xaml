@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="OsitoGames.Nivel2"
+             BackgroundColor="#F7F9FB"
+             NavigationPage.HasNavigationBar="False">
+    <ScrollView>
+        <Grid RowDefinitions="Auto,*,Auto" Padding="24,30">
+
+            <!-- Encabezado -->
+            <Grid Grid.Row="0" ColumnDefinitions="Auto,*,Auto">
+                <Button Grid.Column ="0"
+                    Text="‹"
+        FontSize="42"
+        TextColor="#16B9D5"
+        BackgroundColor="Transparent"
+        Padding="0"
+        BorderWidth="0"
+        HorizontalOptions="Start"
+        VerticalOptions="Center"
+        Clicked="Regresar_Clicked" />
+
+                <Label Grid.Column="1"
+                   Text="Nivel dos"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="#555B65"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center" />
+
+                <Label Grid.Column="2"
+                    Text="★★"
+        FontSize="34"
+        TextColor="Chocolate"
+        HorizontalOptions="Center" />
+
+            </Grid>
+
+            <!-- Contenido -->
+            <VerticalStackLayout Grid.Row="1"
+                             Spacing="22"
+                             VerticalOptions="Center"
+                             HorizontalOptions="Center"
+                             WidthRequest="320">
+
+                <!-- Coloca aquí la imagen del osito -->
+                <Image Source="osito.png"
+                   HeightRequest="145"
+                   WidthRequest="145"
+                   Aspect="AspectFit" />
+
+                <Label Text="★★"
+                   FontSize="34"
+                   TextColor="#FFD12A"
+                   HorizontalOptions="Center" />
+
+                <!-- Palabra con letra faltante -->
+                <HorizontalStackLayout Spacing="14"
+                                   HorizontalOptions="Center">
+                    <Label Text="O"
+                       FontSize="62"
+                       FontAttributes="Bold"
+                       TextColor="#19BFDC" />
+
+                    <Entry x:Name="LetraFaltanteEntry"
+                       FontSize="62"
+                       FontAttributes="Bold"
+                       TextColor="#737983"
+                       BackgroundColor="#EEF1F4"
+                       WidthRequest="70"
+                       HeightRequest="80"
+                       HorizontalTextAlignment="Center"
+                       MaxLength="1"
+                       Placeholder="_"
+                       PlaceholderColor="#B9BFC6" />
+
+                    <Label Text="O"
+                       FontSize="62"
+                       FontAttributes="Bold"
+                       TextColor="#737983" />
+                </HorizontalStackLayout>
+
+                <Label Text="Escribe la letra que falta"
+                   FontSize="16"
+                   TextColor="#9AA0A8"
+                   HorizontalOptions="Center"
+                   Margin="0,4,0,0" />
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="16">
+                    <Button Text="✓"
+            FontSize="28"
+            TextColor="White"
+            BackgroundColor="#53C769"
+            CornerRadius="25"
+            HeightRequest="54"
+            Clicked="ValidarRespuesta_Clicked" />
+
+                    <Button Grid.Column="1"
+            Text="→"
+            FontSize="30"
+            TextColor="White"
+            BackgroundColor="#18BFDC"
+            CornerRadius="25"
+            HeightRequest="54"
+            Clicked="Siguiente_Clicked" />
+
+                </Grid>
+
+            </VerticalStackLayout>
+
+            <!-- Indicador inferior -->
+            <HorizontalStackLayout Grid.Row="2"
+                               HorizontalOptions="Center"
+                               Spacing="6">
+                <BoxView Color="#D8DDE2"
+                     WidthRequest="8"
+                     HeightRequest="8"
+                     CornerRadius="4" />
+
+                <BoxView Color="#18BFDC"
+                     WidthRequest="8"
+                     HeightRequest="8"
+                     CornerRadius="4" />
+
+                <BoxView Color="#D8DDE2"
+                     WidthRequest="8"
+                     HeightRequest="8"
+                     CornerRadius="4" />
+            </HorizontalStackLayout>
+
+        </Grid>
+    </ScrollView>
+</ContentPage>
